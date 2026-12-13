@@ -72,7 +72,7 @@ Daną symulację opisuje szereg parametrów:
 
 ## Wymagania dla aplikacji
 
-Na potrzeby projektu każda para zakłada nowe repozytorium (prywatne!) o nazwie `PO_2025_[dzień][godzina]_[nazwisko1]_[nazwisko2]` i dodaje do niego swojego prowadzącego. 
+Na potrzeby projektu każda para zakłada nowe repozytorium (prywatne!) o nazwie `PO_[rok]_[dzień][godzina]_[nazwisko1]_[nazwisko2]` (np. `PO_2026_PN1315_WOKULSKI_ŁĘCKA`) i dodaje do niego swojego prowadzącego. 
 
 Aplikacja ma być realizowana z użyciem graficznego interfejsu użytkownika z wykorzystaniem biblioteki JavaFX. Można skorzystać z kodu, przygotowanego podczas laboratorium i go rozwinąć. Nie jest dozwolone korzystanie z cudzych prac (z obecnej lub poprzednich edycji). Wykrycie niesamodzielnej pracy będzie traktowane jak plagiat i poskutkuje brakiem zaliczenia przedmiotu!
 
